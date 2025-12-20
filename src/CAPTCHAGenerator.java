@@ -45,7 +45,7 @@ public class CAPTCHAGenerator {
 	JLabel captchaImage;
 	int CAPTCHA_LENGTH = 6;
 	String captchaText = "";
-	int CaptialASCIIAlphabetStart = 65;
+	int CapitalASCIIAlphabetStart = 65;
 	int CapitalASCIIAlphabetEnd = 90;
 	int SmallASCIIAlphabetStart = 97;
 	int SmallASCIIAlphabetEnd = 122;
@@ -200,7 +200,7 @@ public class CAPTCHAGenerator {
 			int charNumber = -1;
 			//33% chance of getting a Capital Alphabet Character
 			if(chance(random, 33))
-				charNumber = generateRandomNumberInRange(random, CaptialASCIIAlphabetStart, CapitalASCIIAlphabetEnd);
+				charNumber = generateRandomNumberInRange(random, CapitalASCIIAlphabetStart, CapitalASCIIAlphabetEnd);
 			//33% chance of getting a Small Alphabet Character
 			else if(chance(random, 33))
 				charNumber = generateRandomNumberInRange(random, SmallASCIIAlphabetStart, SmallASCIIAlphabetEnd);
